@@ -1,0 +1,3 @@
+# Contributing
+
+Useful contributions include parser correctness tests, synthetic malformed records, reproducible offline analysis, corrected compatibility documentation and independent verification. Report firmware train, hardware and evidence level. Do not attach proprietary firmware, personal vehicle identifiers, credentials, modified vehicle dumps, or copied source without redistribution rights. Do not run destructive tests on vehicles. Avoid speculative compatibility claims. Submit small, substantive pull requests with tests. Original contributions must be available under the repository license.

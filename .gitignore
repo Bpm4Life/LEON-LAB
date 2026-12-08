@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.bin
+*.elf
+*.jxe
+*.jar
+*.dump
+*.hex
+*.zip
+local/
