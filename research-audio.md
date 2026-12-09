@@ -13,7 +13,11 @@ Five tone slots were observed. The original three enabled ranges corresponded to
 | Stock sound / candidate config | 110, 20, 1000, 20, 10000 |
 | Candidate / candidate | 110, 250, 1000, 4000, 10000 |
 
-The archived ARM test results reported valid envelopes, publication callbacks, both first-notification orders and a runtime reload. The pair differed from the baseline by 13 body bytes in total. Original and experimental input hashes/CRCs were independently checked in the research archive. One partial sound dataset vehicle write and readback was reported, followed by restoration; full pair persistence, physical five-band response and complete vehicle HMI operation are not established.
+The archived ARM test results reported valid envelopes, publication callbacks, both first-notification orders and a runtime reload. The pair differed from the baseline by 13 body bytes in total. Original and experimental input hashes/CRCs were independently checked in the research archive. An initial partial sound dataset vehicle write and readback was reported, followed by restoration. This earlier milestone is superseded by the field observation below.
+
+## Field milestone — 2026-12-09
+
+The reference vehicle operator reported that the five-band EQ is working and that vocals and instruments are more clearly separated. Following resolution of the recurring dataset diagnostic faults, the operator confirmed that the five bands and tested infotainment functions remained working; the sensor test showed zero. This is a subjective listening and functional observation, not a calibrated acoustic measurement. Independent long-term persistence, recovery and compatibility across other firmware or hardware variants remain unverified.
 
 The public tool is an independent read-only parser; it does not reproduce the proprietary loader or write candidate bytes. Synthetic unit tests validate parser behavior only. No ready-to-flash files are distributed.
 

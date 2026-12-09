@@ -8,11 +8,15 @@ Independent, offline-first research into legacy automotive infotainment interope
 
 | Area | Status | Details |
 |---|---|---|
-| Audio: five-band EQ | Offline candidate verified; full physical EQ not validated | [Audio](research-audio.md) |
-| Dataset integrity and recovery | CRC, size, fallback and limitations documented | [Reliability](research-reliability.md) |
+| Audio: five-band EQ | Five bands working on reference vehicle (operator-reported) | [Audio](research-audio.md) |
+| Dataset integrity and recovery | CRC/fallback research; B200500 resolved on reference vehicle (operator-reported) | [Reliability](research-reliability.md) |
 | CarPlay to analog instrument cluster | Host proof of concept; target integration pending | [Navigation](research-navigation.md) |
 | ARM / QNX emulation | Research evidence, partial target boot | [Emulation](research-emulation.md) |
 | Climatronic and BAP | Capability-gating investigation | [Climate](research-climate.md) |
+
+## Latest field milestone — 2026-12-09
+
+The reference vehicle's five-band EQ is operating, with a reported improvement in vocal and instrument separation. The operator subsequently reported that the recurring B200500 dataset faults were resolved, all infotainment functions tested remained working, and the sensor test showed zero. This is a field observation, not an independent acoustic measurement or a universal compatibility guarantee. See [Audio](research-audio.md) and [Reliability](research-reliability.md) for evidence boundaries.
 
 ## Run locally
 
